@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BDX - Shares Outstanding</title>
+  <!-- Bootstrap CSS for a polished UI -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-ENjdO4Dr2bkBIFxQpeoZQn1Z7v9mZQ3QZ6k5ZrZl5dK0y7N4V3xq5VxRkNQm8/j" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="container py-5">
+    <header class="mb-4 text-center">
+      <h1 id="share-entity-name" class="display-4"></h1>
+      <p class="lead" id="share-subtitle">Live shares outstanding by fiscal year</p>
+    </header>
+
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="card h-100 p-3">
+          <h5 class="card-title">Maximum Shares Outstanding</h5>
+          <p class="mb-1">Value: <strong id="share-max-value">-</strong></p>
+          <p class="mb-0">Fiscal Year: <strong id="share-max-fy">-</strong></p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100 p-3">
+          <h5 class="card-title">Minimum Shares Outstanding</h5>
+          <p class="mb-1">Value: <strong id="share-min-value">-</strong></p>
+          <p class="mb-0">Fiscal Year: <strong id="share-min-fy">-</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-4 d-flex gap-2 flex-wrap">
+      <a href="uid.txt" class="btn btn-outline-secondary" target="_blank" rel="noopener">View attachment uid.txt</a>
+      <a href="data.json" class="btn btn-outline-primary" target="_blank" rel="noopener">Sample data.json</a>
+      <span class="text-muted ms-auto small">Note: The page auto-updates when you pass a CIK via ?CIK=XXXXXXXXXX</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

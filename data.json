@@ -1,0 +1,5 @@
+{
+  "entityName": "Becton Dickinson",
+  "max": {"val": 987.65, "fy": "2022"},
+  "min": {"val": 123.45, "fy": "2021"}
+}
